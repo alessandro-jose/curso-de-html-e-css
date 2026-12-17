@@ -1,0 +1,75 @@
+@charset "UTF-8";
+
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+html, body {
+    width: 100vw;
+    height: 100vh;
+}
+
+body {
+    height: 100%;
+    width: 100%;
+    background: url('../imagens/fundo-madeira.jpg') no-repeat top center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+main {
+    position: relative;
+    padding-top: 30px;
+}
+
+header {
+    position: absolute;
+    z-index: 100;
+    right: 5px;
+    display: flex;
+    flex-direction: column;
+}
+
+.logo {
+    width: 30px;
+    margin: 10px;
+    border-radius: 50%;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.400);
+    box-sizing: border-box;
+}
+
+.logo:hover{
+    scale: 1.5;
+    border: 1px solid rgba(255, 255, 255, 0.637);
+    transform: translate(-3px, -3px);
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.623);
+    transition: transform .3s, border 1s;
+}
+
+#conteudo {
+    position: relative;
+    width: 200px;
+    display: block;
+    margin: auto;
+    scale: 1.25;
+}
+
+#celular {
+    display: block;
+    margin: 30px auto;
+    max-width: 200px;
+    width: 200px;
+}
+
+#iframe {
+    background-color: white;
+    position: absolute;
+    display: block;
+    top: 12.5%;
+    left: 50%;
+    transform: translate(-50%);
+    width: 175px;
+    height: 305px;
+    z-index: 10;
+}

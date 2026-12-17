@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulários</title>
+</head>
+<body>
+    <h1>Testando formulários</h1>
+    <form action="cadastro.php" method="get" autocomplete="on">
+        <fieldset>
+            <legend>Sexo</legend>
+            <p>
+        
+                <input type="radio" name="sexo" id="imas" value="m" checked>
+                <label for="imas">Masculino</label>
+            </p>
+            <p>
+        
+                <input type="radio" name="sexo" id="ifem" value="f">
+                <label for="ifem">Ferminino</label>
+            </p>
+        </fieldset>
+        <fieldset>
+            <legend>Esportes favoritos</legend>
+            <p>
+                <input type="checkbox" name="fut" id="ifut">
+                <label for="ifut" >Football</label>
+            </p>
+            <p>
+                <input type="checkbox" name="bas" id="ibas" checked>
+                <label for="ibas">Basquete</label>
+            </p>
+            <p>
+                <input type="checkbox" name="vol" id="ivol">
+                <label for="ivol">Volêi</label>
+            </p>
+            <p>
+                <input type="checkbox" name="ten" id="iten" checked>
+                <label for="iten">Tênis</label>
+            </p>
+            <p>
+                <input type="checkbox" name="nat" id="inat">
+                <label for="inat">Natação</label>
+            </p>
+        </fieldset>
+        <p>
+            <input type="submit" value="Enviar"> 
+            <input type="reset" value="Apagar">
+        </p>
+    </form>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexible Box</title>
+    <style>
+        .contanier {
+            background-color: aqua;
+
+            display: flex;
+            flex-flow: row wrap;
+            align-content: space-around;
+            height: auto;
+        }
+
+        .item {
+            background-color: gray;
+            border: 1px solid black;
+            text-align: center;
+            padding: 30px;
+            margin: 10px;
+            border-radius: 10px;
+            box-shadow: inset 1px 1px 10px;
+            transition: .3s ease;
+        }
+
+        .item:hover {
+            box-shadow: 1px 1px 10px;
+            transform: translate(-5px, -5px);
+        }
+    </style>
+</head>
+<body>
+    <div class="contanier">
+        <div class="item">A</div>
+        <div class="item">B</div>
+        <div class="item">C</div>
+        <div class="item">D</div>
+        <div class="item">E</div>
+        <div class="item">F</div>
+        <div class="item">G</div>
+        <div class="item">H</div>
+        <div class="item">I</div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,38 @@
+@charset "UTF-8";
+
+/*Geral*/
+
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+html,body {
+    background-color: #233eff;
+    background-repeat: no-repeat;
+    background-size: contain;
+    margin: 0px;
+    padding: 0px;
+    width: 100vw;
+    height: 100vh;
+}
+
+h1 {
+    text-shadow: 2px 2px 3px #001effdc;
+    text-align: center;
+    color: white;
+}
+
+@media screen and (orientation: landscape) {
+    body {
+        background-image: url(../imagens/cev-landscape.jpg);
+        background-position: left bottom;
+    }
+}
+
+@media screen and (orientation: portrait){
+    body {
+        background-image: url(../imagens/cev-portrait.jpg);
+        background-position: center bottom;
+    }
+}

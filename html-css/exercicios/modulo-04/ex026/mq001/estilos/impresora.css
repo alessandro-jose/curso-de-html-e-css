@@ -1,0 +1,23 @@
+@charset "UTF-8";
+
+body {
+    text-align: center;
+}
+
+h1, h2 {
+    text-align: center;
+}
+
+menu {
+    display: none;
+}
+
+article p {
+    text-indent: 30px;
+    text-align: left;
+}
+
+body::after {
+    content: 'Essa versão foi adaptada para PDF';
+    font-weight: bolder;
+}

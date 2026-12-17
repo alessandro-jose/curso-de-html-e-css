@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexible Box</title>
+    <style>
+        .contanier {
+            background-color: aqua;
+
+            display: flex;
+
+            flex-flow: row nowrap;
+        }
+
+        .item {
+            background-color: gray;
+            border: 1px solid black;
+            text-align: center;
+
+            flex-basis: 150px;
+
+            flex-shrink: 0;
+            flex-grow: 1;
+        }
+    </style>
+</head>
+<body>
+    <div class="contanier">
+        <div class="item">A</div>
+        <div class="item">B</div>
+        <div class="item">C</div>
+    </div>
+</body>
+</html>

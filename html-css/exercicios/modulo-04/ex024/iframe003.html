@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iframes</title>
+    <style>
+        iframe {
+            width: 95vw;
+            min-height: 440px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Teste com iframes</h1>
+    <ul>
+        <li><a href="paginas-extras/pag001.html" target="iframe">Primeira pagina</a></li>
+        <li><a href="paginas-extras/pag002.html" target="iframe">Segunda pagina</a></li>
+        <li><a href="paginas-extras/pag003.html" target="iframe">Terceira pagina</a></li>
+    </ul>
+
+    <iframe src="paginas-extras/pag001.html" name="iframe" srcdoc="<h1>Escolha uma das opções acima</h1><p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quos facilis quisquam, voluptates cum non at nostrum natus necessitatibus corporis, maxime corrupti est consequuntur ex alias animi voluptatem quam esse? Ipsum?</p><img src='imagens/cursoemvideo.png'>">
+        <p>Infelizmente o seu navegador não é compativel com iframes.</p>
+    </iframe>
+</body>
+</html>

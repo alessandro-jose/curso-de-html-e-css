@@ -1,0 +1,44 @@
+@charset "UTF-8";
+
+* {
+    margin: 0px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+header {
+    background-color: gray;
+}
+
+header h1 {
+    text-align: center;
+}
+
+menu ul {
+    margin-left: -70px;
+}
+menu li {
+    border-radius: 25px;
+    transition: 0.30s;
+    display: inline-block;
+    padding: 10px;
+    margin: 5px;
+}
+
+menu li:hover {
+    color: white;
+    background: rgba(0, 0, 0, 0.411);
+}
+
+article {
+    display: block;
+    max-width: 700px;
+    margin: auto;
+    padding: 10px;
+    text-indent: 30px;
+    line-height: 25px;
+}
+
+main h2 {
+    text-align: center;
+    margin-top: 10px;
+}

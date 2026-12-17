@@ -1,0 +1,121 @@
+@charset "UTF-8";
+
+* {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    box-sizing: border-box;
+    margin: 0px;
+}
+
+body {
+    display: grid;
+    margin: 0px;
+    grid-template: 60px 40px auto 25px / 1fr 150px;
+    background-color: lightslategray;
+    height: 100vh;
+}
+
+header {
+    grid-area: 1 / 1 / span 1 / span 3;
+    text-align: center;
+    background-color: gray;
+    z-index: 2;
+}
+
+#nav {
+    grid-area: 2 / 1 / span 1/ span 2;
+    background-color: gray;
+    display: flex;
+    align-items: center;
+    box-shadow: 0px 0px 10px;
+}
+
+#nav nav a {
+    padding: 6px;
+    background-color: transparent;
+    cursor: pointer;
+    /* transition: .3s ease, box-shadow .5s; */
+}
+
+#nav nav a:hover {
+    background-color: rgb(175, 174, 174);
+    /* box-shadow: 0px 1px 5px; */
+}
+
+main {
+    display: contents;
+}
+
+#s1 {
+    grid-area: 3 / 1 / span 1/ span 1;
+    padding: 10px;
+    background-color: rgba(212, 199, 199, 0.342);
+    margin: 10px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 6px;
+}
+
+p {
+    text-indent: 30px;
+}
+
+main h1 {
+    margin-top: 50px;
+    text-align: center;
+}
+
+#s2 {
+    display: flex;
+    align-items: center;
+    grid-area: 3 / 2 / span 1 / span 1;
+}
+
+#s2 nav {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    text-align: center;
+    background-color: rgba(172, 164, 164, 0.507);
+    height: 98%;
+    width: 100%;
+    box-shadow: 0px 0px 20px;
+    border-radius: 10px;
+}
+
+nav a {
+    text-decoration: none;
+    line-height: 30px;
+    color: black;
+    padding: 5px;
+    margin: 10px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+#s2 nav a:hover {
+    background-color: gray;
+}
+
+.li {
+    width: 100px;
+    height: 100px;
+    background-color: red;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0px;
+    margin: 0px;
+}
+
+.li img {
+    display: block;
+    width: 100%;
+    text-align: center;
+}
+
+footer {
+    grid-area: 4 / 1 / span 1 / span 2;
+    background-color: rgba(172, 164, 164, 0.603);
+    text-align: center;
+    box-shadow: 0px 0px 10px;
+}

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabelas</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 500px;
+        }
+
+        caption {
+            font-size: 1.3em;
+            font-weight: bold;
+        }
+
+        thead {
+            top: 0;
+            position: sticky;
+            scale: 1;
+            background-color: gray;
+            border: 2px solid black;
+        }
+
+        tr,td, th {
+            border: 0.5px solid black;
+            padding: 8px;
+        }
+
+        .p {
+            background-color: aqua;
+        }
+
+        .s {
+            background-color: brown;
+        }
+
+        .t {
+            background-color: chocolate;
+        }
+
+        .q {
+            background-color: darkslategray;
+        }
+         
+    </style>
+</head>
+<body>
+    <h1>Exercicio de tabelas</h1>
+    <table>
+        <caption>Cadastro</caption>
+        <colgroup>
+            <col class="p">
+            <col class="s" span="2">
+            <col class="q">
+        </colgroup>
+        <thead>
+            <tr>
+                <th>Nome</th>
+                <th>Sexo</th>
+                <th>Idade</th>
+                <th>Profisão</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Ana Maria</td>
+                <td>F</td>
+                <td>25</td>
+                <td>Medica</td>
+            </tr>
+            <tr>
+                <td>Claudio</td>
+                <td>M</td>
+                <td>52</td>
+                <td>Progamador</td>
+            </tr>
+            <tr>
+                <td>Gustavo</td>
+                <td>M</td>
+                <td>32</td>
+                <td>Pedreiro</td>
+            </tr>
+            <tr>
+                <td>Helio</td>
+                <td>M</td>
+                <td>24</td>
+                <td>Dentista</td>
+            </tr>
+            <tr>
+                <td>Maria</td>
+                <td>F</td>
+                <td>83</td>
+                <td>Cozinheiro</td>
+            </tr>
+            <tr>
+                <td>Otavio</td>
+                <td>M</td>
+                <td>82</td>
+                <td>Banqueiro</td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+</html>

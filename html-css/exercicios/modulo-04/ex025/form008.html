@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formularios</title>
+</head>
+<body>
+    <h1>Testando Formularios</h1>
+    <form action="cadastro.php" method="get">
+        <p>
+            <label for="inumon">Número 1:</label>
+            <input type="number" name="numon" id="inumon" required oninput="isom.innerHTML= Number(inumon.value) + Number(inumtw.value)">
+        </p>
+        <p>
+            <label for="inumtw">Número 2:</label>
+            <input type="number" name="numtw" id="inumtw" required oninput="isom.innerHTML= Number(inumon.value) + Number(inumtw.value)">
+        </p>
+        <p>
+            <label for="isom">Soma: </label>
+            <output name="som" id="isom">0</output>
+        </p>
+        <p>
+            <input type="submit" value="Enviar">
+            <input type="reset" value="Limpar">
+        </p>
+    </form>
+</body>
+</html>

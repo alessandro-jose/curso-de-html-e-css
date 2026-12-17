@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexible Box</title>
+    <style>
+        .contanier {
+            background-color: aqua;
+
+            display: flex;
+
+            flex-flow: row nowrap;
+        }
+
+        .item {
+            background-color: gray;
+            border: 1px solid black;
+            text-align: center;
+        }
+
+        #cx1 {
+            /* flex-shrink: 1;
+            flex-grow: 1;
+            flex-basis: 200px; */
+
+            flex: 1 1 200px;
+        }
+
+        #cx2 {
+            /* flex-shrink: 2;
+            flex-grow: 3;
+            flex-basis: 150px; */
+
+            flex:3 2 150px;
+        }
+
+        #cx3 {
+            /* flex-shrink: 2;
+            flex-grow: 5;
+            flex-basis: auto; */
+
+            flex:5 2 auto;
+        }
+    </style>
+</head>
+<body>
+    <div class="contanier">
+        <div class="item" id="cx1">A</div>
+        <div class="item" id="cx2">B</div>
+        <div class="item" id="cx3">C</div>
+    </div>
+</body>
+</html>

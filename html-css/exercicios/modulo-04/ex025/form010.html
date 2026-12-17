@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formularios</title>
+</head>
+<body>
+    <h1>Estudando Formularios</h1>
+    <form action="cadastro.php" method="get" autocomplete="on">
+        <p>
+            <label for="inac">Qual o seu ano de nacimento? </label>
+            <input type="number" name="nac" id="inac" min="1900" oninput="calcularidade()">
+        </p>
+        <p id="on" style="display: none;">
+            <label for="iida">Sua idade é: </label>
+            <output id="iida">0</output>
+        </p>
+        <p>
+            <input type="submit" value="Enviar">
+            <input type="reset" value="Limpar">
+        </p>
+    </form>
+
+    <script>
+        function calcularidade() {
+            let agora = new Date().getFullYear()
+
+            on.style.display = 'block'
+
+            if (inac.value >= 1900 && inac.value <= agora) {
+            
+
+                iida.innerHTML = Number(agora) - Number(inac.value)
+            }else {
+                iida.innerHTML =  '[ERRO] Ano invalido!'
+            }
+
+            
+        }
+    </script>
+</body>
+</html>
